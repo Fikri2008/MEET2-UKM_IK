@@ -1,13 +1,19 @@
-#Resume Pribadi
+# Portofolio Pribadi
 
-Website resume statis.
+disini saya sebagai programer pemula  belajar membuat web portofolio pribadi saya
 
-#Fitur
-Profil & kontak
-Skill & project
+## ✨ Fitur Utama
+- pop up sambutan
+- portofolio diri
 
-##Tech Stack
-HTML, CSS, Vercel
+## 🛠️ Tech Stack
+- **HTML5** — Struktur dan semantik halaman
+- **CSS3** — Tata letak dan styling responsif
+- **Vercel** — Hosting dan deployment statis
 
-#Live Demo
-[Buka website](https://meet2-ukmik.vercel.app)
+## 🌐 Live Demo
+Lihat langsung di: meet2-ukmik.vercel.app
+
+## 👤 Author
+**Saleh Fikri**  
+LinkedIn: [link LinkedIn]([link LinkedIn])
