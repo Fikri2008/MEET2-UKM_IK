@@ -1,10 +1,10 @@
 # Portofolio Pribadi
 
-disini saya sebagai programer pemula  belajar membuat web portofolio pribadi saya
+Di sini saya sebagai programmer pemula belajar membuat web portofolio pribadi.
 
 ## ✨ Fitur Utama
-- pop up sambutan
-- portofolio diri
+- Pop up sambutan
+- Portofolio diri
 
 ## 🛠️ Tech Stack
 - **HTML5** — Struktur dan semantik halaman
@@ -12,7 +12,7 @@ disini saya sebagai programer pemula  belajar membuat web portofolio pribadi say
 - **Vercel** — Hosting dan deployment statis
 
 ## 🌐 Live Demo
-Lihat langsung di: meet2-ukmik.vercel.app
+Lihat langsung di: https://meet2-ukmik.vercel.app
 
 ## 👤 Author
 **Saleh Fikri**  
