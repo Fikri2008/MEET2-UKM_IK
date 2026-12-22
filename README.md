@@ -16,4 +16,4 @@ Lihat langsung di: meet2-ukmik.vercel.app
 
 ## 👤 Author
 **Saleh Fikri**  
-LinkedIn: [link LinkedIn]([link LinkedIn])
+LinkedIn: https://www.linkedin.com/in/fikri-kabes-756558457/
