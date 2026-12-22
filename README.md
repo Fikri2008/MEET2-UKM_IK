@@ -10,4 +10,4 @@ Skill & project
 HTML, CSS, Vercel
 
 #Live Demo
-[Buka website](https://)
+[Buka website](https://meet2-ukmik.vercel.app)
